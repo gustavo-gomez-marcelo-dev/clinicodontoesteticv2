@@ -1,0 +1,44 @@
+.section {
+  padding: 100px 5%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+@media (min-width: 993px) {
+  .section {
+    min-height: 100vh;
+    padding-top: 100px;
+    padding-bottom: 80px;
+  }
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  width: 100%;
+}
+
+/* Nueva grilla asimétrica para la sección Contacto/Mapa */
+.contact-grid-modern {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  width: 100%;
+  align-items: stretch;
+}
+
+@media (max-width: 992px) {
+  .about-grid,
+  .contact-grid-modern {
+    grid-template-columns: 1fr;
+  }
+}

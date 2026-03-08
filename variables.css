@@ -1,0 +1,19 @@
+:root {
+  --primary-color: #0088cc;
+  --secondary-color: #002b59;
+  --accent-color: #f39c12;
+  --dark-color: #1a1a1a;
+  --light-color: #f4f7f9;
+  --white: #ffffff;
+
+  /* Colores Corporativos de Medios de Pago */
+  --success-color: #25d366;
+  --yape-color: #740064;
+  --plin-color: #00e5ff;
+  --cash-color: #27ae60;
+
+  /* Sombras Premium */
+  --glass-bg: rgba(255, 255, 255, 0.95);
+  --shadow-soft: 0 8px 25px rgba(0, 0, 0, 0.06);
+  --shadow-heavy: 0 20px 40px rgba(0, 136, 204, 0.2);
+}
